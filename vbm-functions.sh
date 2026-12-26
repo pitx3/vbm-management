@@ -19,3 +19,7 @@ vbm-running() {
 vbm-list() {
 	echo "this will list all available vms"
 }
+
+vbm-info() {
+	echo "this will show the detailed info for a specific vm"
+}
